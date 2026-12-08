@@ -1,0 +1,107 @@
+export const LEARNING_MODULES = [
+  {
+    id: 'mod-1',
+    level: 'Beginner',
+    badgeColor: '#10B981',
+    title: 'Quantum Bits & Superposition',
+    description:
+      'Understand qubits, Dirac bra-ket notation, probability amplitudes, and how the Bloch sphere visualizes single-qubit states.',
+    duration: '20 min',
+    lessonsCount: 4,
+    completedLessons: 4,
+    lessons: [
+      { id: 'l1', title: 'Classical Bits vs. Qubits', duration: '5 min', completed: true },
+      { id: 'l2', title: 'Dirac Notation & State Vectors', duration: '5 min', completed: true },
+      { id: 'l3', title: 'The Hadamard Gate & Superposition', duration: '5 min', completed: true },
+      { id: 'l4', title: 'Visualizing States on the Bloch Sphere', duration: '5 min', completed: true },
+    ],
+    linkedAlgo: 'bell-state',
+  },
+  {
+    id: 'mod-2',
+    level: 'Beginner',
+    badgeColor: '#10B981',
+    title: 'Single & Multi-Qubit Quantum Gates',
+    description:
+      'Master Pauli-X, Y, Z rotations, phase gates (S, T), and entangling CNOT gates to build your first quantum circuits.',
+    duration: '25 min',
+    lessonsCount: 4,
+    completedLessons: 3,
+    lessons: [
+      { id: 'l5', title: 'Pauli Gates: Bit & Phase Flips', duration: '6 min', completed: true },
+      { id: 'l6', title: 'Phase Shifts (S & T Gates)', duration: '6 min', completed: true },
+      { id: 'l7', title: 'Controlled-NOT & Entanglement', duration: '7 min', completed: true },
+      { id: 'l8', title: 'Building Bell States in Simulator', duration: '6 min', completed: false },
+    ],
+    linkedAlgo: 'deutsch',
+  },
+  {
+    id: 'mod-3',
+    level: 'Intermediate',
+    badgeColor: '#318BFF',
+    title: 'Quantum Oracles & Interference',
+    description:
+      'Explore phase kickback, constructive vs. destructive interference, and how Deutsch’s and Bernstein-Vazirani algorithms outperform classical logic.',
+    duration: '35 min',
+    lessonsCount: 4,
+    completedLessons: 2,
+    lessons: [
+      { id: 'l9', title: 'Phase Kickback Intuition', duration: '8 min', completed: true },
+      { id: 'l10', title: "Deutsch's Algorithm Step-by-Step", duration: '9 min', completed: true },
+      { id: 'l11', title: 'Deutsch-Jozsa Generalization', duration: '9 min', completed: false },
+      { id: 'l12', title: 'Bernstein-Vazirani Secret Recovery', duration: '9 min', completed: false },
+    ],
+    linkedAlgo: 'bernstein-vazirani',
+  },
+  {
+    id: 'mod-4',
+    level: 'Intermediate',
+    badgeColor: '#318BFF',
+    title: "Grover's Amplitude Amplification",
+    description:
+      'Learn how geometric reflections in Hilbert space amplify target solutions quadratically faster than classical brute-force search.',
+    duration: '30 min',
+    lessonsCount: 3,
+    completedLessons: 1,
+    lessons: [
+      { id: 'l13', title: 'Unstructured Search Problem', duration: '8 min', completed: true },
+      { id: 'l14', title: 'Phase Oracles & Inversion About Mean', duration: '11 min', completed: false },
+      { id: 'l15', title: 'Optimal Iteration Count & 2-Qubit Demo', duration: '11 min', completed: false },
+    ],
+    linkedAlgo: 'grover',
+  },
+  {
+    id: 'mod-5',
+    level: 'Advanced',
+    badgeColor: '#743BFF',
+    title: 'Quantum Fourier Transform & Phase Estimation',
+    description:
+      'Bridge time and frequency domains exponentially faster using controlled phase rotations and quantum phase estimation.',
+    duration: '40 min',
+    lessonsCount: 3,
+    completedLessons: 0,
+    lessons: [
+      { id: 'l16', title: 'From Classical FFT to QFT', duration: '12 min', completed: false },
+      { id: 'l17', title: 'Controlled-R_k Phase Cascade', duration: '14 min', completed: false },
+      { id: 'l18', title: 'Quantum Phase Estimation (QPE)', duration: '14 min', completed: false },
+    ],
+    linkedAlgo: 'qft',
+  },
+  {
+    id: 'mod-6',
+    level: 'Advanced',
+    badgeColor: '#743BFF',
+    title: "Shor's Factoring & Post-Quantum Crypto",
+    description:
+      'See how period-finding breaks RSA public-key cryptography and explore modern lattice-based post-quantum defenses.',
+    duration: '45 min',
+    lessonsCount: 3,
+    completedLessons: 0,
+    lessons: [
+      { id: 'l19', title: 'Modular Arithmetic & Period Finding', duration: '15 min', completed: false },
+      { id: 'l20', title: "Shor's Quantum Circuit Architecture", duration: '15 min', completed: false },
+      { id: 'l21', title: 'Continued Fractions & RSA Impact', duration: '15 min', completed: false },
+    ],
+    linkedAlgo: 'shor',
+  },
+];

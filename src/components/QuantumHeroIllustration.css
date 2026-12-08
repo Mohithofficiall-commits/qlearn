@@ -1,0 +1,321 @@
+.qhero-scene {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  min-height: 410px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+.qhero-glow-orb {
+  position: absolute;
+  width: 440px;
+  height: 360px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(116, 59, 255, 0.22) 0%, rgba(49, 139, 255, 0.14) 48%, rgba(255, 255, 255, 0) 74%);
+  filter: blur(22px);
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Soft desk surface shadow */
+.qhero-desk-shadow {
+  position: absolute;
+  bottom: 24px;
+  left: 8%;
+  right: 8%;
+  height: 32px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(66, 54, 128, 0.18) 0%, rgba(66, 54, 128, 0) 72%);
+  z-index: 1;
+}
+
+/* Minimalist plant behind books */
+.qhero-plant {
+  position: absolute;
+  left: 11%;
+  top: 42px;
+  z-index: 2;
+  opacity: 0.86;
+  filter: drop-shadow(0 8px 14px rgba(17, 21, 46, 0.08));
+}
+
+/* Stacked 3D books */
+.qhero-books {
+  position: absolute;
+  left: 3%;
+  bottom: 66px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transform: perspective(600px) rotateY(10deg);
+}
+
+.qhero-book {
+  height: 32px;
+  border-radius: 6px 8px 8px 6px;
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  box-shadow: 0 8px 18px -4px rgba(17, 21, 46, 0.24), inset 0 2px 3px rgba(255, 255, 255, 0.28);
+  position: relative;
+}
+
+.qhero-book::before {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 4px;
+  bottom: 4px;
+  width: 3px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.qhero-book-1 {
+  width: 158px;
+  margin-left: 12px;
+  background: linear-gradient(90deg, #6b52f5 0%, #8f7bff 100%);
+}
+
+.qhero-book-2 {
+  width: 170px;
+  margin-left: 4px;
+  background: linear-gradient(90deg, #4b31b8 0%, #6d4de3 100%);
+}
+
+.qhero-book-3 {
+  width: 182px;
+  background: linear-gradient(90deg, #4f77f5 0%, #72a5ff 100%);
+}
+
+/* Laptop Assembly */
+.qhero-laptop-wrap {
+  position: relative;
+  z-index: 4;
+  margin-left: 56px;
+  margin-top: -12px;
+  filter: drop-shadow(0 24px 36px rgba(26, 22, 68, 0.22));
+}
+
+.qhero-laptop-lid {
+  width: 356px;
+  height: 236px;
+  background: linear-gradient(145deg, #272b45 0%, #15182d 100%);
+  border-radius: 16px 16px 8px 8px;
+  padding: 9px;
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
+  transform: perspective(900px) rotateY(-8deg) rotateX(2deg);
+  position: relative;
+}
+
+.qhero-laptop-screen {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  background: radial-gradient(circle at 38% 52%, #2b1d6b 0%, #151336 56%, #0b0e24 100%);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+}
+
+.qhero-screen-grid {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(167, 139, 250, 0.16) 1px, transparent 1px);
+  background-size: 16px 16px;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.qhero-laptop-base {
+  width: 404px;
+  height: 24px;
+  margin-left: -24px;
+  margin-top: -2px;
+  background: linear-gradient(180deg, #e7e9f5 0%, #c6cbe0 68%, #9aa2c2 100%);
+  border-radius: 4px 4px 16px 16px;
+  transform: perspective(600px) rotateX(55deg) rotateY(-4deg);
+  box-shadow: 0 12px 24px rgba(17, 21, 46, 0.18);
+  position: relative;
+}
+
+.qhero-laptop-notch {
+  position: absolute;
+  top: 2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 64px;
+  height: 5px;
+  border-radius: 99px;
+  background: rgba(17, 21, 46, 0.22);
+}
+
+/* Floating Glass Circuit Card inside/over laptop */
+.qhero-circuit-card {
+  position: relative;
+  z-index: 2;
+  width: 144px;
+  padding: 10px 10px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(196, 181, 253, 0.3);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  align-self: flex-start;
+  margin-top: 8px;
+}
+
+/* Quantum Computing Chip */
+.qhero-chip {
+  position: absolute;
+  left: 20%;
+  bottom: 40px;
+  z-index: 6;
+  width: 78px;
+  height: 56px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #6e35ff 0%, #43269c 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 14px 26px -4px rgba(116, 59, 255, 0.45), inset 0 2px 6px rgba(255, 255, 255, 0.35);
+  transform: perspective(500px) rotateX(36deg) rotateZ(-14deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qhero-chip-pins {
+  position: absolute;
+  inset: -5px;
+  border-radius: 14px;
+  border: 3px dashed rgba(216, 180, 254, 0.85);
+  pointer-events: none;
+}
+
+/* AI Assistant Robot */
+.qhero-robot-wrap {
+  position: absolute;
+  right: 4%;
+  bottom: 48px;
+  z-index: 7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+.qhero-ai-badge {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(116, 59, 255, 0.16);
+  border-radius: 14px;
+  padding: 0.45rem 0.9rem;
+  box-shadow: 0 12px 26px -6px rgba(116, 59, 255, 0.24);
+  text-align: center;
+  margin-bottom: 10px;
+  transform: translateX(18px);
+}
+
+.qhero-ai-badge-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.92rem;
+  color: var(--accent-purple);
+  line-height: 1.15;
+}
+
+.qhero-ai-badge-sub {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--text-navy);
+  white-space: nowrap;
+}
+
+.qhero-robot-head {
+  width: 78px;
+  height: 64px;
+  border-radius: 34px;
+  background: radial-gradient(circle at 30% 25%, #ffffff 0%, #ece9ff 65%, #d5d0f8 100%);
+  box-shadow: 0 12px 24px -4px rgba(49, 46, 129, 0.28), inset 0 -4px 8px rgba(116, 59, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.qhero-robot-antenna {
+  position: absolute;
+  top: -11px;
+  width: 4px;
+  height: 12px;
+  background: #c4b5fd;
+  border-radius: 4px;
+}
+
+.qhero-robot-antenna::after {
+  content: '';
+  position: absolute;
+  top: -5px;
+  left: -3px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffffff 0%, #60a5fa 70%);
+  box-shadow: 0 0 10px #60a5fa;
+}
+
+.qhero-robot-visor {
+  width: 58px;
+  height: 36px;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #171a33 0%, #0d1021 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.qhero-robot-eye {
+  width: 10px;
+  height: 12px;
+  border-radius: 50%;
+  background: #38bdf8;
+  box-shadow: 0 0 10px #38bdf8, 0 0 18px rgba(56, 189, 248, 0.7);
+}
+
+.qhero-robot-body {
+  width: 54px;
+  height: 34px;
+  margin-top: 3px;
+  border-radius: 20px 20px 26px 26px;
+  background: radial-gradient(circle at 30% 25%, #ffffff 0%, #e4e0ff 70%, #c8c1f6 100%);
+  box-shadow: 0 12px 20px -4px rgba(49, 46, 129, 0.25);
+}
+
+@media (max-width: 991px) {
+  .qhero-scene {
+    min-height: 360px;
+    transform: scale(0.92);
+  }
+}
+
+@media (max-width: 575px) {
+  .qhero-scene {
+    min-height: 300px;
+    transform: scale(0.76);
+    margin: -25px auto;
+  }
+}

@@ -1,0 +1,164 @@
+@import './theme.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--text-navy);
+  background: var(--bg-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  color: var(--text-navy);
+  letter-spacing: -0.02em;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Gradient text utilities */
+.text-gradient-purple {
+  background: var(--gradient-text-purple);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-blue {
+  background: var(--gradient-text-blue);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-primary {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Shared QLearn buttons */
+.qlearn-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.82rem 1.75rem;
+  border-radius: var(--radius-pill);
+  border: none;
+  background: var(--gradient-pill);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.98rem;
+  box-shadow: var(--shadow-btn);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.qlearn-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px -6px rgba(116, 59, 255, 0.52);
+  filter: brightness(1.05);
+  color: #ffffff;
+}
+
+.qlearn-btn-primary:active {
+  transform: translateY(0);
+}
+
+.qlearn-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.8rem 1.65rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid rgba(17, 21, 46, 0.22);
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(8px);
+  color: var(--text-navy);
+  font-weight: 600;
+  font-size: 0.98rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.qlearn-btn-secondary:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-purple);
+  background: #ffffff;
+  box-shadow: 0 8px 20px -6px rgba(116, 59, 255, 0.18);
+  color: var(--accent-purple);
+}
+
+/* Shared cards */
+.qlearn-card {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid var(--border-lavender);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.qlearn-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card-hover);
+  border-color: rgba(116, 59, 255, 0.26);
+}
+
+/* Page wrapper */
+.qlearn-page-wrapper {
+  min-height: calc(100vh - 76px);
+  background: linear-gradient(180deg, #faf9ff 0%, #f5f3ff 35%, #ffffff 100%);
+  padding: 2.25rem 0 4rem;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f3ff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(116, 59, 255, 0.25);
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(116, 59, 255, 0.45);
+}
+
+/* Mono code pill */
+.quantum-ket {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  background: rgba(116, 59, 255, 0.08);
+  color: var(--accent-purple);
+  padding: 0.1rem 0.45rem;
+  border-radius: 6px;
+  font-size: 0.9em;
+}
